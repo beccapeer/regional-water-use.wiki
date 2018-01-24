@@ -4,6 +4,7 @@ Water use is assessed in terms of the water embedded in primary energy consumed 
 ## Assumptions for water for primary energy 
 - Using the fuel consumption (MMBTU) reported by power plants to the EIA to calculated total primary energy consumption for electricity generation
 - Primary energy types for this project follow EG & KTS's classifications. The translation from reported EIA fuel types to primary energy classifications in this work are shown in the table below:
+
 EIA Code|	EIA Definition|	This Work Classifies
 ---|---|---
 AB|	Agricultural By-Products| Solid Biomass and RDF
