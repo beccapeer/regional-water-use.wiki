@@ -57,7 +57,19 @@ WO	|Waste/Other Oil. Including crude oil, liquid butane, liquid propane, naphtha
 - Water use is summed across regional boundaries
 
 ### Coal provinces 
+Coal used in electricity generation is separated regionally (by state groupings) into coal provinces that cover regions producing coal in the continental US following EG & KTS's definitions. Water use rates for each coal province and coal type (i.e., bituminous, lignite, subbituminous) from EG & KTS are used. The provinces are defined in the table below:
 
+Province| Abbreviation in Code| States 
+---|---|---
+Northern Great Plains | NGP | MT, ND, WY
+Appalachia/Eastern| APP | AL, eastern KY, MD, OH, PA, TN, VA, WV
+Interior | INT | AR, IL, IN, KS, western KY, MO, OK
+Gulf Coast | GFC | LA, MS, TX
+Rocky Mountain Region | RMR | AZ, CO, NM, UT
+
+Imported coal from countries outside the US was aggregated into a single category for each grade of coal and the average water use rate for that coal type was applied. 
+
+### Primary energy water use for hydroelectricity
 
 
 
