@@ -2,7 +2,7 @@
 Water use is assessed in terms of the water embedded in primary energy consumed at continental US power plants to generate electricity.
 
 # Assumptions for water for primary energy 
-- Using the fuel consumption (MMBTU) reported by power plants to the EIA to calculated total primary energy consumption for electricity generation
+- Using the fuel consumption (MMBTU) reported by power plants to the EIA to calculate total primary energy consumption for electricity generation
 - Primary energy types for this project follow EG & KTS's classifications. The translation from reported EIA fuel types to primary energy classifications in this work are shown in the table below:
 
 EIA Code|	EIA Definition|	This Work Classifies
@@ -71,4 +71,39 @@ Rocky Mountain Region | RMR | AZ, CO, NM, UT
 
 Imported coal from countries outside the US was aggregated into a single category for each grade of coal and the average water use rate for that coal type was applied. 
 
+Eastern and Western Kentucky coal mines were determined based on the county the coal mine was in. The following table describes the Kentucky counties found in the EIA database and the East-West classification used in this work. 
+
+FIPS County ID| County Name| E-W Classification used in this work
+---|---|---
+13| Bell County| East
+19| Boyd County| East
+25| Breathitt County| East
+51| Clay County| East
+59| Daviess County| West
+65| Estill County| East
+71| Floyd County| East
+95| Harlan County| East
+107| Hopkins County| West
+115| Johnson County| East
+119| Knott County| East
+121| Knox County| East
+127| Lawrence County| East
+131| Leslie County| East
+133| Letcher County| East
+139| Livingston County| West
+149| McLean County| West
+153| Magoffin County| East
+159| Martin County| East
+177| Muhlenberg County| West
+183| Ohio County| West
+193| Perry County| East
+195| Pike County| East
+203| Rockcastle County| East
+217| Taylor County| West
+225| Union County| West
+233| Webster County| West
+NA| Based on coal mine name, county is Daviess County, FIPS ID 59| West
+
 ## Primary energy water use for hydroelectricity
+Water embedded in hydroelectric generation is not considered for water embedded in primary energy calculations. 
+
