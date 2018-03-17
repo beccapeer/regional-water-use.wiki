@@ -54,7 +54,7 @@ WO	|Waste/Other Oil. Including crude oil, liquid butane, liquid propane, naphtha
 - Both consumption and withdrawal are calculated using average water use rates
 - Water use is also categorized by water quality (fresh, brackish, etc.) and water type (surface, ground, etc.) for each power plant
 - Water use for hydropower is treated seperately (see [below](##primary-energy-water-use-for-hydroelectricity)) 
-- Water use is summed across regional boundaries
+- Water use is summed across eGRID regions
 
 # Further details on assumptions
 
