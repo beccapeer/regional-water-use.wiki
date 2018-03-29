@@ -2,7 +2,7 @@
 Water use is assessed in terms of the water embedded in primary energy consumed at continental US power plants to generate electricity.
 
 # Assumptions for water for primary energy 
-- Using the fuel consumption (MMBTU) reported by power plants to the EIA to calculate total primary energy consumption for electricity generation
+- Using the fuel consumption (MMBTU) reported by power plants to the EIA to calculate total primary energy consumption for electricity generation (with the exception of solar and wind, which used total annual generation (MWh))
 - Primary energy types for this project follow EG & KTS's classifications. The translation from reported EIA fuel types to primary energy classifications in this work are shown in the table below:
 
 EIA Code|	EIA Definition|	This Work Classifies
@@ -48,8 +48,10 @@ WH	|Waste Heat not directly attributed to a fuel source|	Case-by-case allocation
 WND	|Wind|	Wind
 WO	|Waste/Other Oil. Including crude oil, liquid butane, liquid propane, naphtha, oil waste, re-refined moto oil, sludge oil, tar oil, or other petroleum-based liquid wastes.|	Oil 
 
-- Avereage water use rates from EG & KTS for each primary energy source are applied to calculate water use for each primary energy consumed at a power plant
-- Average water use rates for primary energy consumption include the water embedded in the production, processing, transport, and conversion (excluding power plant cooling) lifecycle stages
+- Total water use from EG & KTS for each primary energy source are applied to calculate national average water use rates for each primary energy consumed (by dividing by total annual energy consumption for electricity generation), with the exception of Oil and Natural Gas
+- Water use for primary energy consumption includes the water embedded in the production, processing, transport, and conversion (excluding power plant cooling) lifecycle stages
+- Calculated water use rates were then applied by fuel type to each power plant's reported primary energy consumption to the EIA
+- For Oil and Natural Gas, an average water use rate was calculated using lifecycle data from EG & KTS for total energy consumption for electricity. This was done to eliminate error in accounting for system losses at the production & transport lifecycle stages. This water use rate was then applied to primary energy consumption reported to the EIA.  
 - Water use rates for power plants consuming coal are specific to coal provinces as defined by EG (or regions, see [below](##coal-provinces))
 - Both consumption and withdrawal are calculated using average water use rates
 - Water use is also categorized by water quality (fresh, brackish, etc.) and water type (surface, ground, etc.) for each power plant
