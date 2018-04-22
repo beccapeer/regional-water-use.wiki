@@ -1,5 +1,5 @@
 # Water used for electricity generation
-Water use is assesed in terms of the physical water used during power plant operation to generate electricity. The majority of this water is used for theromoelectric power plant cooling, but also includes water used in hydroelectric generation. 
+Water use is assesed in terms of the physical water used during power plant operation to generate electricity. The majority of this water is used for thermoelectric power plant cooling, but also includes water used in hydroelectric generation. 
 
 # Assumptions for water used for electricity generation
 - Used 860 Associations to combine power plant boilers with generators and cooling systems (generator-level analysis)
